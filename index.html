@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Pomodoro Timer</title>
+</head>
+<body>
+    <h1>POMODORO</h1>
+    <p>Focus on your task for 25 minutes, then take a 5-minute break.</p>
+    <div id="timer">25:00</div>
+    <input type="text" placeholder="Enter Task" />
+    <div>
+        <button id="start">Start</button>
+        <button id="reset">Reset</button>
+    </div>
+
+    <audio id="ding-sound" src="ding.mp3" preload="auto"></audio>
+    <script src="app.js"></script>
+</body>
+</html>

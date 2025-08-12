@@ -1,0 +1,115 @@
+body{
+    background-color: #4A90E2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+p{
+    font-size: 1.1em;
+    color: #F5F7FA;
+    font-weight: 600;
+    margin: 20px;
+}
+
+#timer{
+    font-size: 4em;
+    font-weight: 900;
+    background-color: #3cfa88;
+    padding: 20px;
+    margin: 40px;
+    border-radius: 100%;
+    width: 200px;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 10px 20px 4px rgba(0, 0, 0, 0.733);
+    border: #8C8C8C 8px solid;
+}
+
+input{
+    font-size: 1.2em;
+    width: 20%;
+    padding: 10px;
+    border: none;
+    border-bottom: 4px solid #000000;
+    background-color: transparent;
+    font-style: #000000;
+}
+
+input:focus{
+    outline: none;
+    border-bottom: 4px solid #F5F7FA;
+}
+
+input::placeholder{
+    color: #F5F7FA;
+    font-style: italic;
+    text-align: center;
+}
+
+#start, #reset{
+    font-size: 1.5em;
+    padding: 10px 20px;
+    margin: 40px;
+    border-radius: 40px;
+    border: whitesmoke solid 2px;
+    cursor: pointer;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.5);
+    background-color: #3cfa88;
+    width: 150px;
+}
+
+#start:hover, #reset:hover{
+    background-color: #ffffff00;
+    color: #F5F7FA;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    #timer {
+        font-size: 3em;
+        width: 150px;
+        padding: 15px;
+        margin: 20px;
+    }
+
+    input {
+        font-size: 1em;
+        width: 80%;
+    }
+
+    #start, #reset {
+        font-size: 1.2em;
+        padding: 8px 16px;
+        margin: 20px;
+        width: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    #timer {
+        font-size: 2.5em;
+        width: 120px;
+        padding: 10px;
+        margin: 15px;
+    }
+
+    input {
+        font-size: 0.9em;
+        width: 90%;
+    }
+
+    #start, #reset {
+        font-size: 1em;
+        padding: 6px 12px;
+        margin: 15px;
+        width: 100px;
+    }
+}
